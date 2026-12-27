@@ -31,7 +31,7 @@ Based in Gurugram, India · open to full-stack, backend, platform and blockchain
 
 ## Experience
 
-- **LCX / Toto Finance**, Software Development Engineer (Jul 2025 – now): led the backend revamp of a regulated real-world-asset tokenization marketplace (listings, orders, on-chain indexing); shipped the airdrop system, a price oracle, and Cardano (Aiken) escrow and minting; own the backend, deploy pipelines and production servers.
+- **LCX / Toto Finance**, Tech Lead (Jul 2025 – now): led the backend revamp of a regulated real-world-asset tokenization marketplace (listings, orders, on-chain indexing); shipped the airdrop system, a price oracle, and Cardano (Aiken) escrow and minting; own the backend, deploy pipelines and production servers.
 - **BlockOn Ventures (Nufi)**, Blockchain Developer (Feb – Jul 2025): built the backend of the [NUFI block explorer](https://scan.nu.finance) with real-time chain indexing; worked on L1 consensus and transaction validation.
 - **Redbelly Network**, Software Engineer, core blockchain (Mar 2024 – Feb 2025): Scalable EVM (reconfiguration, block revival, gas module, genesis contracts), node onboarding contract, CI with upgradeability checks, load tests (TPS, latency).
 - **Grow Digi**, Core Blockchain Developer (Dec 2022 – Mar 2024): implemented PoS consensus for the JumboChain L1, custom Cosmos SDK modules (Go) and the Jumboscan explorer backend.
